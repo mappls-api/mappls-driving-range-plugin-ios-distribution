@@ -31,6 +31,7 @@ https://github.com/mappls-api/mappls-driving-range-plugin-ios-distribution.git
 
 | Version | Dated         | Description |
 |:--------|:--------------|:------------|
+| `2.0.2` | 21 Oct 2026 | - Updated dependencies to the latest SDK. |
 | `2.0.1` | 09 Oct 2026 | - Updated dependencies to the latest SDK. |
 | `2.0.0` | 10 Jun 2025 | - Updated minimum iOS deployment target to 13.0 <br> - Authentication and authorization mechanisms have been revised. |
 | `1.0.2` | 29 Jun, 2023 | API wrappers are moved to MapplsAPIKit and so minimum dependency changed. |
@@ -45,9 +46,9 @@ Below is the list of dependencies which are required to run this SDK:
 
 | Dependency | Version | Repository |
 |:-----------|:--------|:-----------|
-| MapplsAPICore | `2.1.4` | [mappls-api-core-ios-distribution](https://github.com/mappls-api/mappls-api-core-ios-distribution.git) |
-| MapplsAPIKit | `3.0.8` | [mappls-api-kit-ios-distribution](https://github.com/mappls-api/mappls-api-kit-ios-distribution.git) |
-| MapplsMap | `6.1.5` | [mappls-map-ios-distribution-base](https://github.com/mappls-api/mappls-map-ios-distribution-base.git) |
+| MapplsAPICore | `2.1.6` | [mappls-api-core-ios-distribution](https://github.com/mappls-api/mappls-api-core-ios-distribution.git) |
+| MapplsAPIKit | `3.0.10` | [mappls-api-kit-ios-distribution](https://github.com/mappls-api/mappls-api-kit-ios-distribution.git) |
+| MapplsMap | `7.0.1` | [mappls-map-ios-distribution](https://github.com/mappls-api/mappls-map-ios-distribution.git) |
 
 ### [Authorization](#Authorization)
 

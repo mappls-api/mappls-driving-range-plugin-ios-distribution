@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsDrivingRangePlugin",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-driving-range-plugin/MapplsDrivingRangePlugin.xcframework-2.0.1.zip",
-            checksum: "8451dad51e41dd3ecc906b703cfd64e743525d7c857340e760e158debbce077c"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-driving-range-plugin/MapplsDrivingRangePlugin.xcframework-2.0.2.zip",
+            checksum: "9ed7e32ff9c7358ae0d7b8bc1899b770bc80f07b8910f7b768948d08b4288592"
         )
     ]
 )
