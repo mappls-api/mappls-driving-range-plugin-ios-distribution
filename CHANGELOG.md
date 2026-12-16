@@ -1,6 +1,6 @@
 # Changes to the MapplsDrivingRangePlugin for iOS
 
-## 2.0.3 - 21 Oct, 2026
+## 2.0.4 - 16 Dec, 2026
 
 #### Changed
 
