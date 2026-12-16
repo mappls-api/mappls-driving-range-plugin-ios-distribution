@@ -31,6 +31,7 @@ https://github.com/mappls-api/mappls-driving-range-plugin-ios-distribution.git
 
 | Version | Dated         | Description |
 |:--------|:--------------|:------------|
+| `2.0.3` | 21 Oct 2026 | - Minor improvements. <br> - Compiled with Xcode 26.2. |
 | `2.0.2` | 21 Oct 2026 | - Updated dependencies to the latest SDK. |
 | `2.0.1` | 09 Oct 2026 | - Updated dependencies to the latest SDK. |
 | `2.0.0` | 10 Jun 2025 | - Updated minimum iOS deployment target to 13.0 <br> - Authentication and authorization mechanisms have been revised. |
